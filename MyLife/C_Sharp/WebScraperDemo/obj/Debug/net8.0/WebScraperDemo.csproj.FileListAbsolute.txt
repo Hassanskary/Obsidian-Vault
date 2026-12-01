@@ -1,0 +1,17 @@
+F:\MyLife\C_Sharp\WebScraperDemo\bin\Debug\net8.0\WebScraperDemo.exe
+F:\MyLife\C_Sharp\WebScraperDemo\bin\Debug\net8.0\WebScraperDemo.deps.json
+F:\MyLife\C_Sharp\WebScraperDemo\bin\Debug\net8.0\WebScraperDemo.runtimeconfig.json
+F:\MyLife\C_Sharp\WebScraperDemo\bin\Debug\net8.0\WebScraperDemo.dll
+F:\MyLife\C_Sharp\WebScraperDemo\bin\Debug\net8.0\WebScraperDemo.pdb
+F:\MyLife\C_Sharp\WebScraperDemo\bin\Debug\net8.0\HtmlAgilityPack.dll
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\WebScraperDemo.csproj.AssemblyReference.cache
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\WebScraperDemo.GeneratedMSBuildEditorConfig.editorconfig
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\WebScraperDemo.AssemblyInfoInputs.cache
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\WebScraperDemo.AssemblyInfo.cs
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\WebScraperDemo.csproj.CoreCompileInputs.cache
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\WebScrap.8A81691F.Up2Date
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\WebScraperDemo.dll
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\refint\WebScraperDemo.dll
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\WebScraperDemo.pdb
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\WebScraperDemo.genruntimeconfig.cache
+F:\MyLife\C_Sharp\WebScraperDemo\obj\Debug\net8.0\ref\WebScraperDemo.dll

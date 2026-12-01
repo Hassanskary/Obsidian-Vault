@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "FaRQ5UPByVk=",
+  "success": true,
+  "projectFilePath": "F:\\MyLife\\C_Sharp\\WebScraperDemo\\WebScraperDemo.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\EL-Bustan\\.nuget\\packages\\htmlagilitypack\\1.12.4\\htmlagilitypack.1.12.4.nupkg.sha512"
+  ],
+  "logs": []
+}

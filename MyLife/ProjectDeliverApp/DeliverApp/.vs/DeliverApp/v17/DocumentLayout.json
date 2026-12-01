@@ -1,0 +1,281 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\views\\account\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:views\\account\\signup.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:models\\applicationuser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\viewmodel\\signupvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:viewmodel\\signupvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\wwwroot\\css\\all.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:wwwroot\\css\\all.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:globalusing.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\data\\dappcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:data\\dappcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:views\\home\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|f:\\mylife\\projectdeliverapp\\deliverapp\\migrations\\20251128160837_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F28FDF6F-C9E9-4A04-A8CD-F0A4D817E82C}|DeliverApp.csproj|solutionrelative:migrations\\20251128160837_init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "all.css",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\wwwroot\\css\\all.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\all.css",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\wwwroot\\css\\all.css",
+              "RelativeToolTip": "wwwroot\\css\\all.css",
+              "ViewState": "AgIAALYBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-28T19:14:11.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAACoAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T16:29:56.394Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SignUpVM.cs",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\ViewModel\\SignUpVM.cs",
+              "RelativeDocumentMoniker": "ViewModel\\SignUpVM.cs",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\ViewModel\\SignUpVM.cs",
+              "RelativeToolTip": "ViewModel\\SignUpVM.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAowBEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:15:20.459Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20251128160837_init.cs",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Migrations\\20251128160837_init.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251128160837_init.cs",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Migrations\\20251128160837_init.cs",
+              "RelativeToolTip": "Migrations\\20251128160837_init.cs",
+              "ViewState": "AgIAAMcAAAAAAAAAAAAgwNEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T16:08:37.346Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:48:25.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "GlobalUsing.cs",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\GlobalUsing.cs",
+              "RelativeDocumentMoniker": "GlobalUsing.cs",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\GlobalUsing.cs",
+              "RelativeToolTip": "GlobalUsing.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T12:34:30.276Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Signup.cshtml",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Account\\Signup.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Signup.cshtml",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Account\\Signup.cshtml",
+              "RelativeToolTip": "Views\\Account\\Signup.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAAFsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T23:39:13.787Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T15:48:51.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\Error.cshtml",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-28T16:08:05.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DAppContext.cs",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Data\\DAppContext.cs",
+              "RelativeDocumentMoniker": "Data\\DAppContext.cs",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Data\\DAppContext.cs",
+              "RelativeToolTip": "Data\\DAppContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:49:37.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-28T15:44:12.49Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:42:39.271Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ApplicationUser.cs",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Models\\ApplicationUser.cs",
+              "RelativeDocumentMoniker": "Models\\ApplicationUser.cs",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Models\\ApplicationUser.cs",
+              "RelativeToolTip": "Models\\ApplicationUser.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAA1wA4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-28T15:40:26.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Login.cshtml",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T23:37:44.433Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Home\\Login.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Login.cshtml",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Views\\Home\\Login.cshtml",
+              "RelativeToolTip": "Views\\Home\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-23T23:33:31.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "F:\\MyLife\\ProjectDeliverApp\\DeliverApp\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T23:32:34.778Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
